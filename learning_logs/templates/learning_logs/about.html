@@ -1,0 +1,43 @@
+{% extends "learning_logs/base.html" %}
+
+{% block page_header %}
+    <h1>ℹ️ About Learning Log</h1>
+{% endblock page_header %}
+
+{% block content %}
+    <div class="row">
+        <div class="col-md-8">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">What is Learning Log?</h5>
+                    <p class="card-text">
+                        Learning Log is a web application designed to help you track your learning journey.
+                        You can create topics, add entries, and organize your knowledge in one place.
+                    </p>
+                    
+                    <h5 class="card-title mt-4">Features</h5>
+                    <ul>
+                        <li>📝 Create and organize learning topics</li>
+                        <li>✏️ Add detailed entries to any topic</li>
+                        <li>📚 Track your progress over time</li>
+                        <li>🔒 Secure user accounts</li>
+                        <li>📱 Responsive design - works on all devices</li>
+                    </ul>
+                    
+                    <h5 class="card-title mt-4">How It Works</h5>
+                    <ol>
+                        <li>Create an account</li>
+                        <li>Start by adding a topic you want to learn</li>
+                        <li>Add entries to document what you've learned</li>
+                        <li>Review and edit your entries as you learn more</li>
+                    </ol>
+                    
+                    <div class="mt-4">
+                        <a href="{% url 'learning_logs:index' %}" class="btn btn-primary">Go to Home</a>
+                        <a href="{% url 'learning_logs:topics' %}" class="btn btn-success">View Topics</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+{% endblock content %}
