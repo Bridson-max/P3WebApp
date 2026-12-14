@@ -7,7 +7,7 @@ os.makedirs('users/templates/registration', exist_ok=True)
 login_html = '''{% extends "learning_logs/base.html" %}
 
 {% block page_header %}
-    <h1>🔐 Login</h1>
+    <h1> Login</h1>
 {% endblock page_header %}
 
 {% block content %}
@@ -48,5 +48,5 @@ login_html = '''{% extends "learning_logs/base.html" %}
 with open('users/templates/registration/login.html', 'w') as f:
     f.write(login_html)
 
-print("✅ Fixed! Login template created successfully.")
+print(" Fixed! Login template created successfully.")
 print("Now restart your server: python manage.py runserver")
